@@ -48,17 +48,27 @@ Nos repositórios, compartilho o código e explico o que pratiquei em cada etapa
 
 ## 🚀 Projetos em destaque
 
+### 🗓️ Bela Agenda | Java
+
+Sistema de gerenciamento de agendamentos e disponibilidade para profissionais e estabelecimentos do setor de beleza e bem-estar.
+
+Desenvolvido com Java 21 e Maven, aplicando programação orientada a objetos, modelagem de domínio, validação de dados e regras de negócio para controle de capacidade e gerenciamento dos estados dos agendamentos.
+
+Em evolução para uma aplicação desktop com interface gráfica, testes automatizados e persistência de dados.
+
+[Conheça o projeto](https://github.com/carolinarope/bela-agenda-java)
+
 ### 🎬 Cenaflix
 
-Projeto acadêmico para cadastrar, consultar, editar e excluir filmes, com filtro por categoria. A interface usa Java Swing, e os dados são armazenados no MySQL via JDBC.
+Aplicação desktop para gerenciamento de filmes, utilizando Java Swing, MySQL e JDBC, com operações de cadastro, consulta, atualização, exclusão e filtros por categoria.
 
-[Ver código, imagens e instruções de execução](https://github.com/carolinarope/Java-projetos-academicos/tree/main/Cenaflix_java_jdbc)
+[Ver projeto](https://github.com/carolinarope/Java-projetos-academicos/tree/main/Cenaflix_java_jdbc)
 
-### 🗓️ Bela Agenda — Projeto Integrador
+### 🐍 Bela Agenda | Python
 
-Sistema de agendamentos para salões de beleza, criado como Projeto Integrador. Na primeira versão, dá para cadastrar clientes e serviços e organizar horários pelo terminal. Essa versão usa Python e salva os registros em JSON. A próxima etapa do projeto é a versão em Java com MySQL.
+Primeira implementação do Bela Agenda, desenvolvida em Python com orientação a objetos, validações e persistência de dados em JSON.
 
-[Ver a versão em Python](https://github.com/carolinarope/bela-agenda-python)
+[Ver projeto](https://github.com/carolinarope/bela-agenda-python)
 
 ---
 
