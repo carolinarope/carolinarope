@@ -40,6 +40,10 @@ Nos repositórios, compartilho o código e explico o que pratiquei em cada etapa
 <img src="https://img.shields.io/badge/Java-AC7CD9?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/Python-C69DE9?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-DCA9DC?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/JUnit%205-AC7CD9?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Maven-AC7CD9?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
+<img src="https://img.shields.io/badge/Git-AC7CD9?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-AC7CD9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
 
@@ -54,7 +58,9 @@ Sistema de gerenciamento de agendamentos e disponibilidade para profissionais e 
 
 Desenvolvido com Java 21 e Maven, aplicando programação orientada a objetos, modelagem de domínio, validação de dados e regras de negócio para controle de capacidade e gerenciamento dos estados dos agendamentos.
 
-Em evolução para uma aplicação desktop com interface gráfica, testes automatizados e persistência de dados.
+Conta com testes unitários automatizados utilizando JUnit 5 para validar as regras de negócio do sistema.
+
+Em evolução para uma aplicação desktop com interface gráfica e persistência de dados.
 
 [Conheça o projeto](https://github.com/carolinarope/bela-agenda-java)
 
@@ -69,6 +75,22 @@ Aplicação desktop para gerenciamento de filmes, utilizando Java Swing, MySQL e
 Primeira implementação do Bela Agenda, desenvolvida em Python com orientação a objetos, validações e persistência de dados em JSON.
 
 [Ver projeto](https://github.com/carolinarope/bela-agenda-python)
+
+---
+
+## 🧪 Testes e Qualidade de Software (QA)
+
+Venho explorando práticas de qualidade de software em meus projetos, utilizando testes automatizados para verificar comportamentos esperados, validar regras de negócio e identificar possíveis falhas.
+
+| Projeto | Práticas aplicadas |
+|---|---|
+| Bela Agenda | JUnit 5, Maven, testes unitários, cenários positivos e negativos, validação de exceções |
+
+**Resultado da execução de 15/12/2026:** 7 testes executados, 0 falhas, 0 erros e 0 testes ignorados.
+
+- [Conheça a documentação dos testes unitários](https://github.com/carolinarope/bela-agenda-java#testes-unit%C3%A1rios-e-qualidade-de-software)
+- [Confira o código dos testes](https://github.com/carolinarope/bela-agenda-java/blob/main/src/test/java/br/com/belaagenda/service/AgendamentoServiceTest.java)
+- [Confira o Pull Request](https://github.com/carolinarope/bela-agenda-java/pull/6)
 
 ---
 
