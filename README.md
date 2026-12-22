@@ -1,33 +1,24 @@
+<h1 align="center">Oi, eu sou a Carolina! 👋</h1>
 
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:5925A9,100:4E359D&height=230&section=header&text=CAROLINA%20RODRIGUES&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"
-    width="100%"
-    alt="Carolina Rodrigues"
-  />
-</div>
+<p align="center">
+  <img src="assets/perfil/desenvolvimento.svg" width="320" alt="Desenvolvimento de Software" />
+</p>
 
+### 👩‍💻 Sobre mim
 
-<div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=5925A9&center=true&vCenter=true&width=520&height=50&lines=Desenvolvimento+de+Software"
-    alt="Desenvolvimento de Software"
-  />
-</div>
+<img align="right" width="30%" src="assets/perfil/notebook.gif" alt="Carolina programando no notebook" />
 
----
+Sou estudante de **Análise e Desenvolvimento de Sistemas pela Uniube** e do curso **Técnico em Desenvolvimento de Sistemas pelo Senac**.
 
-## 👩‍💻 Sobre mim
+Tenho interesse em compreender como os sistemas funcionam, desde a identificação das necessidades dos usuários até a implementação e os testes de cada funcionalidade.
 
-Minha curiosidade por tecnologia se transformou em interesse pelo desenvolvimento de software.
+Atualmente, venho aprofundando meus conhecimentos em **Java, programação orientada a objetos e bancos de dados relacionais**. Nos meus projetos, também trabalho com documentação técnica, levantamento de requisitos, prototipação, testes automatizados e controle de versão.
 
-Atualmente, curso **Análise e Desenvolvimento de Sistemas** e o **Técnico em Desenvolvimento de Sistemas**, com foco em Java e desenvolvimento backend.
+Sempre gostei de entender como as coisas funcionam, investigar problemas e ajudar outras pessoas a encontrar soluções para dificuldades com tecnologia.
 
-Por meio de projetos autorais e acadêmicos, venho desenvolvendo conhecimentos em programação orientada a objetos, modelagem de sistemas, bancos de dados relacionais, testes automatizados e controle de versão.
+Busco minha primeira oportunidade em TI, com interesse em **desenvolvimento de software, análise e suporte a sistemas**, tanto em estágios quanto em posições de nível inicial.
 
-Busco minha primeira oportunidade profissional em tecnologia, com interesse em desenvolvimento de software e análise de sistemas.
-
-Neste GitHub, compartilho meus projetos, estudos e aprendizados, documentando a evolução de cada solução e os desafios encontrados durante seu desenvolvimento.
+<br clear="all" />
 
 ---
 
@@ -60,7 +51,7 @@ Sistema de gerenciamento de agendamentos e disponibilidade para profissionais e 
 
 Desenvolvido com Java 21 e Maven, aplicando programação orientada a objetos, modelagem de domínio, validação de dados e regras de negócio para controle de capacidade e gerenciamento dos estados dos agendamentos.
 
-O projeto conta com 15 cenários de testes unitários utilizando JUnit 5, documentação técnica, 14 wireframes e prototipação interativa desenvolvida no Figma.
+O projeto inclui testes unitários com JUnit 5, documentação técnica, 14 wireframes e um protótipo interativo no Figma.
 
 Atualmente, encontra-se em evolução para uma aplicação desktop com Java Swing e futura integração com MySQL.
 
@@ -88,13 +79,15 @@ Venho explorando práticas de qualidade de software em meus projetos, utilizando
 |---|---|
 | Bela Agenda | JUnit 5, Maven, testes unitários, cenários positivos e negativos, validação de exceções |
 
-**Última validação registrada (20/12/2026):** execução bem-sucedida dos 15 testes unitários, conforme [PR #9](https://github.com/carolinarope/bela-agenda-java/pull/9).
+No **Bela Agenda**, corrigi um problema no controle de vagas. Se um horário já tem três vagas ocupadas, por exemplo, o sistema recusa a redução da capacidade para duas e mantém a capacidade anterior.
 
-- [Conheça a documentação dos testes unitários](https://github.com/carolinarope/bela-agenda-java#testes-unit%C3%A1rios-e-qualidade-de-software)
+Com os oito novos cenários do [PR #10](https://github.com/carolinarope/bela-agenda-java/pull/10), a classe `AgendamentoServiceTest` passou a ter **23 testes unitários**. Os novos testes cobrem alterações de capacidade, cancelamentos e horários bloqueados.
+
 - [Confira o código dos testes](https://github.com/carolinarope/bela-agenda-java/blob/main/src/test/java/br/com/belaagenda/service/AgendamentoServiceTest.java)
 - [Testes iniciais — PR #6](https://github.com/carolinarope/bela-agenda-java/pull/6)
 - [Agendamentos duplicados — PR #7](https://github.com/carolinarope/bela-agenda-java/pull/7)
 - [Identidade das ofertas de horário — PR #8](https://github.com/carolinarope/bela-agenda-java/pull/8)
+- [Controle de capacidade — issue #4](https://github.com/carolinarope/bela-agenda-java/issues/4)
 
 ---
 
@@ -129,7 +122,11 @@ Venho explorando práticas de qualidade de software em meus projetos, utilizando
 
 ---
 
-## 🌐 Vamos conectar?
+<h2 align="center">Vamos nos conectar? 💜</h2>
+
+<p align="center">
+  <img src="assets/perfil/cafe.gif" width="160" alt="Carolina de fones de ouvido tomando café" />
+</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/carolina-rope/">
@@ -138,4 +135,9 @@ Venho explorando práticas de qualidade de software em meus projetos, utilizando
       alt="Conecte-se comigo no LinkedIn"
     />
   </a>
+  <a href="mailto:carolinaropedev@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-4E359D?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Enviar e-mail" />
+  </a>
 </div>
+
+<p align="center"><em>Obrigada pela visita! ☕</em></p>
