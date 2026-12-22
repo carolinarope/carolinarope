@@ -45,6 +45,11 @@ Neste GitHub, compartilho meus projetos, estudos e aprendizados, documentando a 
 
 </div>
 
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=carolinarope&show_icons=true&hide_border=false&bg_color=191B22&title_color=C4B5FD&text_color=E5E7EB&icon_color=A78BFA&border_color=5925A9&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas públicas do GitHub de Carolina Rodrigues" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolinarope&layout=compact&hide_border=false&bg_color=191B22&title_color=C4B5FD&text_color=E5E7EB&border_color=5925A9&locale=pt-br&custom_title=Linguagens%20mais%20utilizadas" alt="Distribuição das linguagens nos repositórios públicos de Carolina Rodrigues" />
+</div>
+
 ---|---|---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="26" height="26" alt="Java" /> **Java** | ![55%](https://geps.dev/progress/55?barColor=E76F00) | 55% |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="26" height="26" alt="Python" /> **Python** | ![40%](https://geps.dev/progress/40?barColor=3776AB) | 40% |
