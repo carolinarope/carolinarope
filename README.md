@@ -33,10 +33,19 @@ Neste GitHub, compartilho meus projetos, estudos e aprendizados, documentando a 
 
 ## 🛠️ Tecnologias
 
-Autoavaliação do meu conhecimento atual, com base nos estudos e projetos práticos. Os percentuais representam minha percepção de aprendizado, não uma certificação.
+<div align="center">
 
-| Tecnologia | Conhecimento | Autoavaliação |
-|---|---|---:|
+<img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+
+</div>
+
+---|---|---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="26" height="26" alt="Java" /> **Java** | ![55%](https://geps.dev/progress/55?barColor=E76F00) | 55% |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="26" height="26" alt="Python" /> **Python** | ![40%](https://geps.dev/progress/40?barColor=3776AB) | 40% |
 | **SQL** | ![40%](https://geps.dev/progress/40?barColor=64748B) | 40% |
