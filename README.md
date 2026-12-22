@@ -50,15 +50,6 @@ Neste GitHub, compartilho meus projetos, estudos e aprendizados, documentando a 
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolinarope&layout=compact&hide_border=false&bg_color=191B22&title_color=C4B5FD&text_color=E5E7EB&border_color=5925A9&locale=pt-br&custom_title=Linguagens%20mais%20utilizadas" alt="Distribuição das linguagens nos repositórios públicos de Carolina Rodrigues" />
 </div>
 
----|---|---:|
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="26" height="26" alt="Java" /> **Java** | ![55%](https://geps.dev/progress/55?barColor=E76F00) | 55% |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="26" height="26" alt="Python" /> **Python** | ![40%](https://geps.dev/progress/40?barColor=3776AB) | 40% |
-| **SQL** | ![40%](https://geps.dev/progress/40?barColor=64748B) | 40% |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="26" height="26" alt="Git" /> **Git** | ![50%](https://geps.dev/progress/50?barColor=F05032) | 50% |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/junit/junit-original.svg" width="26" height="26" alt="JUnit" /> **JUnit** | ![45%](https://geps.dev/progress/45?barColor=25A162) | 45% |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="26" height="26" alt="HTML" /> **HTML** | ![40%](https://geps.dev/progress/40?barColor=E34F26) | 40% |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="26" height="26" alt="CSS" /> **CSS** | ![35%](https://geps.dev/progress/35?barColor=1572B6) | 35% |
-
 ---
 
 ## 🚀 Projetos em destaque
