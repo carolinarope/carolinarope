@@ -8,37 +8,33 @@
 
 <img align="right" width="30%" src="assets/perfil/notebook.gif" alt="Carolina programando no notebook" />
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas pela Uniube** e do curso **Técnico em Desenvolvimento de Sistemas pelo Senac**.
+Sou estudante de **Análise e Desenvolvimento de Sistemas pela Uniube** e do curso **Técnico em Desenvolvimento de Sistemas pelo Senac**, com formação técnica em Administração.
 
-Tenho interesse em compreender como os sistemas funcionam, desde a identificação das necessidades dos usuários até a implementação e os testes de cada funcionalidade.
+Na minha experiência com atendimento e rotinas administrativas, aprendi a ouvir as pessoas, investigar dificuldades e explicar procedimentos passo a passo.
 
-Atualmente, venho aprofundando meus conhecimentos em **Java, programação orientada a objetos e bancos de dados relacionais**. Nos meus projetos, também trabalho com documentação técnica, levantamento de requisitos, prototipação, testes automatizados e controle de versão.
+Hoje estudo **Java, programação orientada a objetos e bancos de dados relacionais**. Meu principal projeto acadêmico é o [Bela Agenda](https://github.com/carolinarope/bela-agenda-java), um sistema de agendamentos para estabelecimentos de beleza e bem-estar.
 
-Sempre gostei de entender como as coisas funcionam, investigar problemas e ajudar outras pessoas a encontrar soluções para dificuldades com tecnologia.
-
-Busco minha primeira oportunidade em TI, com interesse em **desenvolvimento de software, análise e suporte a sistemas**, tanto em estágios quanto em posições de nível inicial.
+Busco minha primeira oportunidade em TI, em **estágios ou vagas de nível inicial** em desenvolvimento, análise ou suporte a sistemas.
 
 <br clear="all" />
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven" />
 <img src="https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit 5" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Figma-4E359D?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
-</div>
-
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=carolinarope&show_icons=true&hide_border=false&bg_color=191B22&title_color=C4B5FD&text_color=E5E7EB&icon_color=A78BFA&border_color=5925A9&locale=pt-br&custom_title=Estat%C3%ADsticas%20do%20GitHub" alt="Estatísticas públicas do GitHub de Carolina Rodrigues" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolinarope&layout=compact&hide_border=false&bg_color=191B22&title_color=C4B5FD&text_color=E5E7EB&border_color=5925A9&locale=pt-br&custom_title=Linguagens%20mais%20utilizadas" alt="Distribuição das linguagens nos repositórios públicos de Carolina Rodrigues" />
 </div>
 
 ---
@@ -47,19 +43,19 @@ Busco minha primeira oportunidade em TI, com interesse em **desenvolvimento de s
 
 ### 🗓️ Bela Agenda | Java
 
-Sistema de gerenciamento de agendamentos e disponibilidade para profissionais e estabelecimentos do setor de beleza e bem-estar.
+Desenvolvo o Bela Agenda como Projeto Integrador do Senac. A proposta é ajudar quem atende no salão a consultar vagas, registrar reservas e acompanhar cancelamentos.
 
-Desenvolvido com Java 21 e Maven, aplicando programação orientada a objetos, modelagem de domínio, validação de dados e regras de negócio para controle de capacidade e gerenciamento dos estados dos agendamentos.
+Trabalhei no levantamento de requisitos, na modelagem UML e na criação de 14 wireframes e um protótipo interativo no Figma. Em Java, implementei regras para evitar reservas duplicadas e liberar vagas após cancelamentos.
 
-O projeto inclui testes unitários com JUnit 5, documentação técnica, 14 wireframes e um protótipo interativo no Figma.
+A versão publicada funciona no console, com dados em memória. A interface em Java Swing e a integração com MySQL estão previstas para as próximas etapas.
 
-Atualmente, encontra-se em evolução para uma aplicação desktop com Java Swing e futura integração com MySQL.
+**Java 21 · Maven · JUnit 5 · UML · Figma**
 
 [Conheça o projeto](https://github.com/carolinarope/bela-agenda-java)
 
-### 🎬 Cenaflix
+### 🎬 Cenaflix | Java Swing e JDBC
 
-Aplicação desktop para gerenciamento de filmes, utilizando Java Swing, MySQL e JDBC, com operações de cadastro, consulta, atualização, exclusão e filtros por categoria.
+Desenvolvi uma aplicação desktop para cadastrar, consultar, atualizar e excluir filmes. Usei JDBC para acessar o MySQL e implementei um filtro por categoria na tela de consulta.
 
 [Ver projeto](https://github.com/carolinarope/Java-projetos-academicos/tree/main/Cenaflix_java_jdbc)
 
@@ -71,23 +67,13 @@ Primeira implementação do Bela Agenda, desenvolvida em Python com orientação
 
 ---
 
-## 🧪 Testes e Qualidade de Software (QA)
+## 🔍 Investigação de problemas e qualidade de software
 
-Venho explorando práticas de qualidade de software em meus projetos, utilizando testes automatizados para verificar comportamentos esperados, validar regras de negócio e identificar possíveis falhas.
+No Bela Agenda, investiguei o que acontecia quando um estabelecimento tentava reduzir a capacidade de um horário que já tinha reservas. Se três vagas estão ocupadas, por exemplo, o sistema precisa recusar a redução para duas.
 
-| Projeto | Práticas aplicadas |
-|---|---|
-| Bela Agenda | JUnit 5, Maven, testes unitários, cenários positivos e negativos, validação de exceções |
+Corrigi essa regra e escrevi testes com **JUnit 5** para verificar tanto a recusa da alteração quanto a preservação da capacidade anterior. Os testes também cobrem alterações permitidas, cancelamentos e bloqueios de horários.
 
-No **Bela Agenda**, corrigi um problema no controle de vagas. Se um horário já tem três vagas ocupadas, por exemplo, o sistema recusa a redução da capacidade para duas e mantém a capacidade anterior.
-
-Com os oito novos cenários do [PR #10](https://github.com/carolinarope/bela-agenda-java/pull/10), a classe `AgendamentoServiceTest` passou a ter **23 testes unitários**. Os novos testes cobrem alterações de capacidade, cancelamentos e horários bloqueados.
-
-- [Confira o código dos testes](https://github.com/carolinarope/bela-agenda-java/blob/main/src/test/java/br/com/belaagenda/service/AgendamentoServiceTest.java)
-- [Testes iniciais — PR #6](https://github.com/carolinarope/bela-agenda-java/pull/6)
-- [Agendamentos duplicados — PR #7](https://github.com/carolinarope/bela-agenda-java/pull/7)
-- [Identidade das ofertas de horário — PR #8](https://github.com/carolinarope/bela-agenda-java/pull/8)
-- [Controle de capacidade — issue #4](https://github.com/carolinarope/bela-agenda-java/issues/4)
+[Consultar testes](https://github.com/carolinarope/bela-agenda-java/blob/main/src/test/java/br/com/belaagenda/service/AgendamentoServiceTest.java) · [Ver a correção no PR #10](https://github.com/carolinarope/bela-agenda-java/pull/10)
 
 ---
 
@@ -106,7 +92,7 @@ Com os oito novos cenários do [PR #10](https://github.com/carolinarope/bela-age
 - **Análise e Desenvolvimento de Sistemas — Uniube:** maio de 2026 a novembro de 2028 (previsão).
 - **Técnico em Desenvolvimento de Sistemas — Senac:** em andamento.
 - **Técnico em Administração — Senac:** concluído.
-- **Certificado complementar de Assistente de Administração de Banco de Dados — Senac:** concedido após a conclusão de uma disciplina do Técnico em Desenvolvimento de Sistemas.
+- **Assistente de Administração de Banco de Dados — Senac (394 h)** — certificação vinculada ao curso Técnico em Desenvolvimento de Sistemas.
 
 ---
 
